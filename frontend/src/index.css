@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Prose styles for rendered opinion HTML */
+.opinion-html {
+  @apply text-sm text-gray-700 leading-relaxed;
+}
+.opinion-html p {
+  @apply mb-3;
+}
+.highlight-excerpt {
+  background-color: #fef08a;
+  border-radius: 2px;
+  padding: 0 2px;
+}
+
