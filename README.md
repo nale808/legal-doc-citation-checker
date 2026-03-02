@@ -1,6 +1,6 @@
 # Legal Doc Citation Checker
 
-An AI-powered tool that automatically verifies every legal citation in a brief or memo — checking whether cases exist, whether statutes are current, and whether the propositions attributed to them are accurate.
+An AI-powered tool that automatically verifies every legal citation in a brief or memo, checking whether cases exist, whether statutes are current, and whether the propositions attributed to them are accurate.
 
 ![Upload Screen](docs/screenshots/01-upload-screen.png)
 
